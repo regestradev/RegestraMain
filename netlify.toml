@@ -1,0 +1,13 @@
+# Netlify configuration file
+
+[build]
+  # This command builds the frontend application
+  command = "vite build"
+  # The directory that contains the built site
+  publish = "dist"
+
+[functions]
+  # The directory where serverless functions are located
+  directory = "netlify/functions"
+  # Use esbuild for faster function bundling
+  node_bundler = "esbuild"
